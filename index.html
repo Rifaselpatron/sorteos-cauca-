@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071a44">
+  <title>Lotería del Cauca | Selección de boletas</title>
+  <meta name="description" content="Elige tus números, consulta el total automáticamente y revisa los datos de pago antes de enviar tu comprobante.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lotería del Cauca | Selección de boletas">
+  <meta property="og:description" content="🎟️ 1 boleta por $50.000 COP o 5 por $95.000 COP. Selecciona tus números y envíalos por WhatsApp.">
+  <meta property="og:image" content="premio.jpg">
+  <meta property="og:image:secure_url" content="premio.jpg">
+  <meta property="og:image:alt" content="Premio principal de la rifa">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lotería del Cauca | Selección de boletas">
+  <meta name="twitter:description" content="🍀 1 boleta por $50.000 COP o 5 por $95.000 COP. Elige tus números y envíalos por WhatsApp.">
+  <meta name="twitter:image" content="premio.jpg">
+  <meta name="twitter:image:alt" content="Premio principal de la Lotería del Cauca">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="casino-glow glow-one"></div>
+  <div class="casino-glow glow-two"></div>
+  <div class="floating-decor decor-one">🍀</div>
+  <div class="floating-decor decor-two">🎰</div>
+  <div class="floating-decor decor-three">🃏</div>
+  <div class="floating-decor decor-four">💰</div>
+
+  <header class="hero">
+    <div class="brandbar">
+      <div class="top-badge"><span>🇨🇴</span> LOTERÍA DEL CAUCA · EXPERIENCIA INDEPENDIENTE</div>
+      <div class="socials"><span class="top-badge">INFORMACIÓN DE PAGO</span></div>
+    </div>
+    <div class="country-label">🇨🇴 LOTERÍA DEL CAUCA · BOLETAS</div>
+
+    <h1>LOTERÍA <span>DEL CAUCA</span></h1>
+    <p class="hero-subtitle">✨ Información clara para elegir tus boletas ✨</p>
+    <p class="tagline">🎟️ Selecciona tus números · 💳 revisa el total · 📲 envía tu comprobante</p>
+    <p class="tagline">Rifa independiente. No es el sitio oficial de la Lotería del Cauca.</p>
+
+    <div class="trust-row">
+      <span>🍀 LOTERÍA DEL CAUCA</span>
+      <span>💳 SELECCIÓN DE NÚMEROS</span>
+      <span>🎟️ ELIGE TUS BOLETAS</span>
+      <span>🏦 PAGO POR BANCOLombia</span>
+    </div>
+
+    <div class="prize-card">
+      <div class="prize-copy">
+        <div class="mini-label">🏆 INFORMACIÓN DE BOLETAS</div>
+        <h2>ELIGE TUS BOLETAS</h2>
+        <p><strong>1 boleta por $50.000 COP</strong> o <strong>5 boletas por $95.000 COP</strong>. ¡La promoción se repite por cada grupo de 5!</p>
+        <div class="lucky-pills">
+          <span>🎟️ 1 por $50.000 COP</span>
+          <span>🔥 5 por $95.000 COP</span>
+          <span>🎉 10 por $190.000 COP · 15 por $285.000 COP</span>
+        </div>
+      </div>
+      <div class="prize-photo">
+        <div class="photo-placeholder">
+          <img class="prize-image" src="premio.jpg" alt="Foto del premio"
+               onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+          <div class="photo-fallback">
+            <span>🚙</span>
+            <b>AQUÍ VA LA FOTO<br>DEL PREMIO</b>
+            <small>La foto está en la misma carpeta que index.html</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="single-price-card"><span>🎟️ PROMOCIÓN</span><strong>1 por $50.000 · 5 por $95.000 COP</strong></div>
+
+    <div class="stats">
+      <div class="total-stat"><strong>10.000</strong><span>NÚMEROS TOTALES</span></div>
+      <div class="available-stat"><strong id="availableCount">10.000</strong><span>DISPONIBLES</span></div>
+      <div class="blocked-stat"><strong id="blockedCount">0</strong><span>VENDIDOS</span></div>
+    </div>
+    <div class="progress-card">
+      <div class="progress-head">
+        <div><span class="eyebrow">🎟️ DISPONIBILIDAD DEL TABLERO</span><strong><span id="progressPercent">0</span>% bloqueados</strong></div>
+        <span class="progress-chip">4.000 DISPONIBLES</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill" style="width:0%"></div></div>
+      <div class="progress-labels"><span>🟢 4.000 disponibles</span><span>🔴 6.000 marcados como vendidos</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="payment-box">
+      <div class="payment-title">🏦 NUESTRO MÉTODO DE PAGO</div>
+      <div class="bank-card">
+        <div class="bank-heading"><span class="bank-logo">🏦</span><div><strong>BANCOLOMBIA</strong><small>Cuenta de ahorros · Transferencia por llave Bre-B</small></div><span class="secure-tag">PAGO</span></div>
+        <div class="bank-detail"><div><small>NOMBRE DEL TITULAR</small><strong>Emeli Rodríguez</strong></div></div>
+        <div class="bank-detail"><div><small>NÚMERO / LLAVE INFORMADA</small><strong id="bankKey">29700056307</strong></div><button class="copy-btn" type="button" data-copy="29700056307">COPIAR</button></div>
+        <div class="account-type"><span>TIPO DE CUENTA</span><strong>Ahorros</strong></div>
+        <p class="bre-note">✅ Realice el pago desde cualquier cuenta bancaria por medio de la Llave Bre-B.</p>
+        <p class="bre-note">❤️🙏 Al realizar el pago, envíe la confirmación al organizador para verificarlo y recibir su factura de compra.</p>
+      </div>
+      <p class="edit-note">Antes de transferir, verifique en su aplicación bancaria que el titular y los datos coincidan. Esta es una rifa independiente y no es el portal oficial de la Lotería del Cauca. La selección en esta página no confirma por sí sola una reserva ni un pago.</p>
+    </section>
+
+    <section class="legend">
+      <div><span class="dot available"></span> Disponible</div>
+      <div><span class="dot unavailable"></span> Vendido</div>
+      <div><span class="dot selected-dot"></span> Seleccionado</div>
+      <div class="selected-info">🎯 Seleccionados: <b id="selectedCount">0</b></div>
+    </section>
+
+    <section class="number-panel">
+      <div class="panel-title">
+        <div class="panel-kicker">🇨🇴 🍀 LOTERÍA DEL CAUCA · DEMOSTRACIÓN 🍀 🇨🇴</div>
+        <h2>🎰 ELIGE TUS NÚMEROS</h2>
+        <p>Busca un número o filtra el tablero. Los números rojos están marcados como vendidos y no se pueden seleccionar.</p><p class="inventory-disclaimer">Los rangos rojos fueron marcados manualmente según la solicitud. El tablero no verifica pagos ni ventas en tiempo real; confirma cada operación con el organizador.</p>
+      </div>
+      <div class="number-tools">
+        <label class="number-search"><span>⌕</span><input id="numberSearch" type="search" inputmode="numeric" maxlength="5" placeholder="Buscar número (ej. 0248)" aria-label="Buscar número"></label>
+        <div class="filter-tabs" role="group" aria-label="Filtrar números">
+          <button type="button" class="filter-tab active" data-filter="all">Todos</button>
+          <button type="button" class="filter-tab" data-filter="available">Verdes</button>
+          <button type="button" class="filter-tab" data-filter="blocked">Vendidos</button>
+          <button type="button" class="filter-tab" data-filter="selected">Elegidos</button>
+        </div>
+        <p class="results-label" id="resultsLabel">Mostrando 10.000 números</p>
+      </div>
+      <div id="numbers" class="numbers-grid"></div>
+    </section>
+
+    <section class="purchase">
+      <div class="ticket-icon">🎟️</div>
+      <h2>TUS NÚMEROS SELECCIONADOS</h2>
+      <p id="selectedText">Aún no has seleccionado números.</p>
+
+      <div class="price-summary" id="priceSummary">
+        <span>TOTAL A PAGAR</span>
+        <strong id="totalPrice">$0 COP</strong>
+      </div>
+
+      <button id="clearBtn" class="secondary">Limpiar selección</button>
+      <button id="reserveBtn" class="primary" disabled>VER RESUMEN</button>
+      
+    </section>
+  </main>
+
+  <aside class="sticky-checkout" id="stickyCheckout" aria-live="polite">
+    <div class="sticky-info">
+      <span class="sticky-kicker">🎟️ TU SELECCIÓN</span>
+      <strong id="stickyNumbers">Selecciona tus números</strong>
+      <small><span id="stickyCount">0</span> números · <b id="stickyTotal">$0 COP</b></small>
+    </div>
+    <button class="primary sticky-pay" id="stickyPayBtn" type="button" disabled>VER RESUMEN</button>
+  </aside>
+
+  <div class="payment-modal" id="paymentModal" aria-hidden="true">
+    <div class="payment-modal-backdrop" id="paymentModalBackdrop"></div>
+    <div class="payment-modal-card" role="dialog" aria-modal="true" aria-labelledby="paymentModalTitle">
+      <button class="modal-close" id="closePaymentModal" aria-label="Cerrar">×</button>
+      <div class="modal-icon">🎟️</div>
+      <h2 id="paymentModalTitle">RESUMEN DE SELECCIÓN</h2>
+      <p class="modal-subtitle">Resumen de los números elegidos. La selección no confirma una reserva ni un pago; verifica los datos con el organizador.</p>
+      <div class="modal-order">
+        <div><span>NÚMEROS</span><strong id="modalNumbers">—</strong></div>
+        <div><span>CANTIDAD</span><strong id="modalCount">0</strong></div>
+        <div class="modal-total"><span>TOTAL A PAGAR</span><strong id="modalTotal">$0 COP</strong></div>
+      </div>
+      <p class="modal-note">Rifa independiente, no afiliada a la Lotería del Cauca. La disponibilidad debe ser confirmada por el organizador.</p>
+    </div>
+  </div>
+
+<footer>
+      <div class="footer-brand">🍀 LOTERÍA DEL CAUCA</div>
+
+      <small>© 2026 · Sitio independiente. Rifa independiente; no representa ni está afiliada a la Lotería del Cauca.</small>
+    </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
